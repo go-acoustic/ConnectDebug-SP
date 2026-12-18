@@ -27,15 +27,15 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Connect",
-            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.16/Connect_XCFramework_Debug.zip",
-            checksum: "01142e020b167c3df370c543c605aafb9e00d7300362119038b0033aec66d40b"),
+            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.17/Connect_XCFramework_Debug.zip",
+            checksum: "9a8996822d0e3d2910d2db67580cec5a757f9cb846b8b45c9699e92db3395b36"),
         .binaryTarget(
             name: "Tealeaf",
-            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.16/Tealeaf_XCFramework_Debug.zip",
-            checksum: "75e81bdf495fc57bc99644ae16e962b44da5f11b0cb56493a548d96c58438f6b"),
+            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.17/Tealeaf_XCFramework_Debug.zip",
+            checksum: "5057f1b52828b79033bebbf6b901a87c47c3d0a1fc5fe9ac56f1645557d60a2d"),
         .binaryTarget(
             name: "EOCore",
-            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.16/EOCore_XCFramework_Debug.zip",
-            checksum: "47cf96e265840ee17037dd90eaf019597d14de9910ca9ca2e342940c10fb57c8"),
+            url: "https://github.com/go-acoustic/Connect/releases/download/2.3.17/EOCore_XCFramework_Debug.zip",
+            checksum: "c6d20f3ec28dbadcd53516662bfa51155f9a3582b7e5affed4222faa66f27cad"),
     ]
 )
